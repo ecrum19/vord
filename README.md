@@ -19,6 +19,7 @@ It extends SPARQL Service Description with explicit restriction resources and va
 - `examples/wikidata-query-service.ttl`: the Wikidata Query Service's query limits: a processing-time budget and an error-query limit per client identity, with penalties of unpublished size
 - `examples/bgee.ttl`: Bgee's endpoint as a client observed it: queries accepted with GET only, and a gateway timeout
 - `notes/limits-not-expressible.md`: limits found on live endpoints that VoRD could not express, what VoRD 0.4 added for them, and what remains open
+- `notes/ratelimit-headers-comparison.md`: VoRD compared with the IETF draft "RateLimit header fields for HTTP" (-12), with proposals
 
 ## Publishing Pattern
 
